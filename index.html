@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de [Tu Nombre], estudiante de Desarrollo Web">
+    <meta name="author" content="[Tu Nombre]">
+    <title>[Tu Nombre] - Portafolio Personal</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#formacion">Formación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 id="top">[Tu Nombre Completo]</h1>
+        <h2>Estudiante de Desarrollo Web</h2>
+        <p><em>"[Tu frase o lema personal]"</em></p>
+
+        <img src="[URL_DE_TU_FOTO_O_AVATAR]" width="200" height="200" alt="Foto de [Tu Nombre]">
+
+        <section id="perfil">
+            <h2>Perfil profesional</h2>
+            <p>Estudiante de <strong>Desarrollo Web</strong> con interés en
+            <mark>frontend</mark> y experiencias digitales. Actualmente aprendiendo
+            HTML, CSS y JavaScript, con el objetivo de construir mi primer proyecto
+            propio en los próximos meses.</p>
+
+            <ul>
+                <li><strong>15</strong> ejercicios de código completados <small>(este ciclo)</small></li>
+                <li><strong>3</strong> proyectos de clase entregados</li>
+                <li><strong>1</strong> certificación en curso</li>
+            </ul>
+        </section>
+
+        <section id="experiencia">
+            <h2>Experiencia</h2>
+            <table border="1">
+                <tr>
+                    <th>Período</th>
+                    <th>Rol / Proyecto</th>
+                    <th>Descripción</th>
+                </tr>
+                <tr>
+                    <td>2025 — actual</td>
+                    <td>[Nombre del rol o proyecto]</td>
+                    <td>[Breve descripción]</td>
+                </tr>
+                <tr>
+                    <td>2024</td>
+                    <td>[Otro rol o proyecto]</td>
+                    <td>[Breve descripción]</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="formacion">
+            <h2>Formación</h2>
+            <dl>
+                <dt>[Nombre de tu institución]</dt>
+                <dd>[Carrera o curso] · [Años]</dd>
+
+                <dt>[Otra institución o certificación]</dt>
+                <dd>[Detalle] · [Año]</dd>
+            </dl>
+        </section>
+
+        <section id="stack">
+            <h2>Stack técnico</h2>
+            <h3>Frontend</h3>
+            <ul>
+                <li>HTML5 y CSS3</li>
+                <li>JavaScript</li>
+            </ul>
+            <h3>Herramientas</h3>
+            <ul>
+                <li>Git y GitHub</li>
+                <li>VS Code</li>
+            </ul>
+        </section>
+
+        <p>
+            Encuéntrame en:
+            <a href="https://github.com/TU_USUARIO" target="_blank">GitHub</a> |
+            <a href="https://linkedin.com/in/TU_USUARIO" target="_blank">LinkedIn</a>
+        </p>
+
+        <!-- Sección de contacto: formulario + datos -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>
+                [Tu Ciudad, Perú] <br>
+                [Tu correo electrónico] <br>
+                [Tu teléfono / WhatsApp]
+            </p>
+
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="correo">Correo:</label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <label for="telefono">Teléfono:</label><br>
+                <input type="tel" id="telefono" name="telefono"><br><br>
+
+                <label for="fecha">Fecha de contacto preferida:</label><br>
+                <input type="date" id="fecha" name="fecha"><br><br>
+
+                <label for="motivo">Motivo:</label><br>
+                <select id="motivo" name="motivo">
+                    <option value="practica">Oferta de prácticas</option>
+                    <option value="proyecto">Colaboración en proyecto</option>
+                    <option value="otro">Otro</option>
+                </select><br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
+            <p><a href="#top">Volver arriba</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Tu Nombre]. Hecho con dedicación en Perú.</p>
+    </footer>
+</body>
+</html>
